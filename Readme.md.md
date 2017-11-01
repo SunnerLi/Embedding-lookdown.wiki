@@ -1,5 +1,9 @@
 # Embedding lookdown
 
+[![Packagist](https://img.shields.io/badge/Tensorflow-1.3.0-yellow.svg)]()
+[![Packagist](https://img.shields.io/badge/Tensorlayer-1.6.4-blue.svg)]()
+
+
 Abstrace
 ---
 In traditional seq2seq model, the predict words can be translate automatically by the model. In latest tensorflow version, the `train_helper` class is added to generate the corresponding tag. However, there's few mechanism that can transfer the word embedding vector into index sequence. This repository is the extension of tensorlayer. The `EmbeddingReverseLayer` is defined in this project.
