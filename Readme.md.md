@@ -8,6 +8,13 @@ Abstrace
 ---
 In traditional seq2seq model, the predict words can be translate automatically by the model. In latest tensorflow version, the `train_helper` class is added to generate the corresponding tag. However, there's few mechanism that can transfer the word embedding vector into index sequence. This repository is the extension of tensorlayer. The `EmbeddingReverseLayer` is defined in this project.
 
+How to lookdown
+---
+1. The layer will compute the **L2 distance** between whole word vectors and input embedding
+2. The distance will add negative sign and shift over zero
+3. The softmax will shrink the vector as probability view
+4. The index with maximum probability will be picked    
+
 Usage
 ---
 1. Import the `layer_extern.py` file.
