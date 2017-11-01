@@ -12,6 +12,9 @@ Usage
 >>> # network is the graph which had contained embedding
 >>> network = layer_extern.EmbeddingReverseLayer(network, 'embedding', 'embedding_reverse')
 ```
+You can check `demo.py` for more detail.    
+<br/>
+
 
 Notice
 ---
