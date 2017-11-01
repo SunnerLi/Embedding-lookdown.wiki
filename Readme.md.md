@@ -2,9 +2,16 @@
 
 Abstrace
 ---
-In traditional seq2seq model, the predict words can be translate automatically by the model. In latest tensorflow version, the `train_helper` class is added to generate the corresponding tag. However, there's few mechanism that can transfer the word embedding vector into index sequence. 
+In traditional seq2seq model, the predict words can be translate automatically by the model. In latest tensorflow version, the `train_helper` class is added to generate the corresponding tag. However, there's few mechanism that can transfer the word embedding vector into index sequence. This repository is the extension of tensorlayer. The `EmbeddingReverseLayer` is defined in this project.
 
-This repository is the extension of tensorlayer. The `EmbeddingReverseLayer` is defined in this project. You just need to import the `layer_extern.py` file. Next, you can see the reverse result! 
+Usage
+---
+1. Import the `layer_extern.py` file.
+2. Use `EmbeddingReverseLayer` layer, for example:
+```python
+>>> # network is the graph which had contained embedding
+>>> network = layer_extern.EmbeddingReverseLayer(network, 'embedding', 'embedding_reverse')
+```
 
 Notice
 ---
